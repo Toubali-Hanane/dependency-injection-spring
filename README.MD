@@ -53,7 +53,7 @@ c. Framework Spring
 * Java
 * Spring Framework
 * Maven
-* IntelliJ IDEA / Eclipse
+* IntelliJ IDEA 
 
 
 TOUBALI HANANE 
